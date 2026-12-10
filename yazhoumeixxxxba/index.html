@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲妹xxxx_亚洲风格城市生活指南_亚洲女性生活方式观察</title>
+<meta name="description" content="亚洲妹xxxx是面向亚洲都市年轻女性的生活方式平台，提供穿搭灵感、城市漫游、身心养护与真实故事，记录亚洲女孩的日常选择与成长。">
+<meta name="keywords" content="亚洲妹xxxx,亚洲女性,城市生活,穿搭灵感,生活方式">
+<meta name="theme-color" content="#2b2a4c">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+  :root{
+    --ink:#1f1e33;
+    --ink-soft:#5a5872;
+    --brand:#4b3f9e;
+    --brand-deep:#2b2a4c;
+    --accent:#e0782d;
+    --accent-soft:#fbe7d6;
+    --mint:#2f8f79;
+    --bg:#f7f5fb;
+    --card:#ffffff;
+    --line:#e4e0ef;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(43,42,76,.10);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:clamp(15px,1.6vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:10px 18px;z-index:99;border-radius:0 0 10px 0;}
+  .skip:focus{left:0;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,245,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;gap:18px;
+    min-height:68px;
+  }
+  .logo{
+    font-size:1.28rem;font-weight:800;letter-spacing:.02em;
+    color:var(--brand-deep);display:flex;align-items:center;gap:9px;
+  }
+  .logo:hover{text-decoration:none;color:var(--brand);}
+  .logo .dot{width:13px;height:13px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+  nav.main-nav{margin-left:auto;}
+  nav.main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;}
+  nav.main-nav a{
+    display:inline-block;padding:9px 13px;border-radius:10px;
+    color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#ece8f8;color:var(--brand);text-decoration:none;}
+  .nav-tools{display:flex;align-items:center;gap:8px;}
+  .icon-btn{
+    border:1px solid var(--line);background:var(--card);color:var(--brand-deep);
+    cursor:pointer;font:inherit;font-size:.9rem;font-weight:700;
+    padding:8px 13px;border-radius:11px;transition:.22s;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px);}
+  .menu-toggle{display:none;}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 82% -10%,rgba(224,120,45,.20),transparent 62%),
+      radial-gradient(800px 460px at 8% 110%,rgba(47,143,121,.18),transparent 62%),
+      linear-gradient(160deg,#efeaf9 0%,#f7f5fb 55%,#fdf1e6 100%);
+    padding:clamp(44px,7vw,86px) 0 clamp(40px,6vw,70px);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(26px,5vw,54px);align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--line);color:var(--brand);
+    padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+  }
+  h1{
+    font-size:clamp(1.85rem,4.4vw,3.05rem);
+    line-height:1.24;margin:.55em 0 .4em;color:var(--brand-deep);letter-spacing:-.01em;
+  }
+  h1 em{font-style:normal;color:var(--accent);}
+  .hero p.lead{font-size:clamp(1rem,1.8vw,1.13rem);color:var(--ink-soft);max-width:38em;margin:0 0 1.5em;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;}
+  .btn{
+    display:inline-block;border-radius:12px;padding:13px 24px;font-weight:700;font-size:.98rem;
+    border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.22s;text-align:center;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(75,63,158,.28);}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;}
+  .hero-figure{position:relative;}
+  .hero-figure img{
+    border-radius:26px;box-shadow:var(--shadow);
+    aspect-ratio:4/4.4;object-fit:cover;width:100%;
+  }
+  .hero-badge{
+    position:absolute;left:-6px;bottom:20px;background:#fff;border:1px solid var(--line);
+    border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft);max-width:230px;
+  }
+  .hero-badge strong{display:block;color:var(--brand-deep);font-size:1.05rem;}
+
+  /* stats strip */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(28px,5vw,44px);}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;}
+  .stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--brand);line-height:1.2;}
+  .stat span{font-size:.83rem;color:var(--ink-soft);}
+
+  /* sections */
+  section{padding:clamp(46px,7vw,80px) 0;}
+  .sec-head{max-width:46em;margin-bottom:clamp(24px,4vw,38px);}
+  .sec-head h2{font-size:clamp(1.45rem,3.2vw,2.1rem);margin:0 0 .4em;color:var(--brand-deep);line-height:1.3;}
+  .sec-head p{margin:0;color:var(--ink-soft);}
+  .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;margin-bottom:.6em;display:block;}
+
+  /* feature cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6cff0;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1;}
+  .tag{
+    align-self:flex-start;font-size:.75rem;font-weight:800;letter-spacing:.06em;
+    padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:#9c4a11;
+  }
+  .tag.mint{background:#dff2ec;color:#1f6b5a;}
+  .tag.violet{background:#e9e5fb;color:#3d3188;}
+  .card h3{margin:0;font-size:1.08rem;color:var(--brand-deep);line-height:1.4;}
+  .card p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+  .card .meta{margin-top:auto;font-size:.8rem;color:#8a879c;}
+
+  /* two column story */
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,50px);align-items:center;}
+  .story img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .story h2{font-size:clamp(1.4rem,3vw,2rem);margin:.1em 0 .55em;color:var(--brand-deep);line-height:1.32;}
+  .story p{color:var(--ink-soft);margin:0 0 1em;}
+  .story ul{padding-left:1.1em;color:var(--ink-soft);margin:0 0 1.2em;}
+  .story li{margin-bottom:.45em;}
+
+  /* filter + list */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;align-items:center;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:8px 16px;border-radius:999px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{position:relative;margin-left:auto;min-width:min(260px,100%);}
+  .search-box input{
+    width:100%;padding:10px 14px 10px 38px;border-radius:12px;border:1px solid var(--line);
+    font:inherit;font-size:.9rem;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{outline:3px solid var(--accent);outline-offset:2px;border-color:var(--brand);}
+  .search-box::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1.1rem;}
+  .search-hint{font-size:.82rem;color:var(--ink-soft);margin:0 0 16px;}
+
+  .journal{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,26px);}
+  .entry{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;display:flex;flex-direction:column;gap:10px;transition:.25s;
+  }
+  .entry:hover{box-shadow:var(--shadow);border-color:#d6cff0;transform:translateY(-3px);}
+  .entry h3{margin:0;font-size:1.05rem;color:var(--brand-deep);}
+  .entry p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+  .entry .row{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:8px;font-size:.82rem;color:#8a879c;}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:5px 13px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#9c4a11;}
+  .empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:36px 12px;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+  .gallery figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#ddd;}
+  .gallery img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .4s ease;}
+  .gallery figure:hover img{transform:scale(1.06);}
+  .gallery figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:22px 14px 12px;
+    color:#fff;font-size:.8rem;font-weight:700;
+    background:linear-gradient(to top,rgba(20,18,40,.82),transparent);
+  }
+
+  /* faq */
+  .faq{display:grid;gap:12px;max-width:56em;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;transition:.2s;
+  }
+  details[open]{border-color:#d6cff0;box-shadow:var(--shadow);}
+  summary{
+    cursor:pointer;list-style:none;padding:17px 34px 17px 0;position:relative;
+    font-weight:700;color:var(--brand-deep);
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+    color:var(--brand);font-size:1.35rem;font-weight:700;line-height:1;
+  }
+  details[open] summary::after{content:"–";}
+  details p{margin:0 0 17px;color:var(--ink-soft);font-size:.94rem;}
+
+  /* comment + modal */
+  .talk{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px;}
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);
+    background:var(--brand-deep);color:#fff;padding:12px 22px;border-radius:12px;
+    font-size:.9rem;font-weight:600;box-shadow:var(--shadow);z-index:99;transition:transform .32s ease;max-width:90vw;text-align:center;
+  }
+  .toast.show{transform:translate(-50%,0);}
+  .modal{
+    position:fixed;inset:0;background:rgba(24,22,46,.55);z-index:100;
+    display:none;align-items:center;justify-content:center;padding:20px;
+  }
+  .modal.open{display:flex;}
+  .modal-box{
+    background:#fff;border-radius:20px;max-width:440px;width:100%;padding:26px;
+    box-shadow:0 24px 60px rgba(20,18,40,.35);position:relative;
+  }
+  .modal-box h3{margin:0 0 .5em;color:var(--brand-deep);font-size:1.2rem;}
+  .modal-box p{margin:0 0 1.2em;color:var(--ink-soft);font-size:.95rem;}
+  .modal-close{
+    position:absolute;right:14px;top:14px;border:none;background:#f0edf9;color:var(--brand-deep);
+    width:34px;height:34px;border-radius:50%;font-size:1.05rem;cursor:pointer;line-height:1;
+  }
+  .modal-close:hover{background:var(--brand);color:#fff;}
+
+  /* footer */
+  footer.site{
+    background:var(--brand-deep);color:#cfcbe6;padding:clamp(42px,6vw,66px) 0 26px;margin-top:10px;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(22px,4vw,40px);}
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .9em;letter-spacing:.05em;}
+  footer.site p{font-size:.9rem;margin:0 0 1em;max-width:30em;color:#b9b4d6;}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site li{margin-bottom:.5em;}
+  footer.site a{color:#cfcbe6;font-size:.9rem;}
+  footer.site a:hover,footer.site a:focus-visible{color:#fff;}
+  .foot-logo{color:#fff;font-weight:800;font-size:1.16rem;margin-bottom:.5em;display:block;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:clamp(28px,5vw,44px);
+    padding-top:18px;font-size:.82rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#a49fc6;
+  }
+  #toTop{
+    position:fixed;right:18px;bottom:20px;z-index:60;
+    border:none;background:var(--brand);color:#fff;width:46px;height:46px;border-radius:50%;
+    font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--accent);}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .gallery{grid-template-columns:repeat(3,1fr);}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1;max-width:420px;}
+    .story{grid-template-columns:1fr;}
+    .journal{grid-template-columns:1fr;}
+    .menu-toggle{display:inline-flex;align-items:center;gap:7px;}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);display:none;padding:10px 0;
+    }
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;padding:0 clamp(16px,4vw,32px);}
+    nav.main-nav a{display:block;padding:12px 10px;font-size:1rem;}
+    .nav{margin-left:0;flex-wrap:wrap;}
+    .nav-tools{margin-left:auto;}
+    header.site{position:sticky;}
+    .nav{position:relative;}
+    .search-box{margin-left:0;width:100%;}
+    .filter-bar .search-box{min-width:100%;}
+  }
+  @media (max-width:560px){
+    .cards{grid-template-columns:1fr;}
+    .gallery{grid-template-columns:repeat(2,1fr);}
+    .stats{grid-template-columns:1fr 1fr;gap:10px;}
+    .stat{padding:13px 14px;}
+    .foot-grid{grid-template-columns:1fr;}
+    .btn{width:100%;}
+    .cta-row{gap:10px;}
+    .hero-badge{position:static;margin-top:12px;max-width:none;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>亚洲妹xxxx</a>
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#topics">生活专题</a></li>
+        <li><a href="#journal">城市手记</a></li>
+        <li><a href="#gallery">街拍图集</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="shareBtn" type="button">分享</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">亚洲都市女性生活方式观察</span>
+        <h1 id="hero-title">亚洲妹xxxx：把日常过成<em>自己的样子</em></h1>
+        <p class="lead">我们相信，亚洲妹xxxx不只是一个称呼，而是一种自我表达的方式。这里记录亚洲女孩在城市里的穿搭选择、通勤节奏、独处时光与小确幸，用真实经验帮助更多女性找到舒服又笃定的生活步调。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#topics">浏览生活专题</a>
+          <a class="btn btn-ghost" href="#journal">阅读城市手记</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>128+</b><span>城市生活实录</span></div>
+          <div class="stat"><b>36 座</b><span>覆盖亚洲城市</span></div>
+          <div class="stat"><b>每周</b><span>三次内容更新</span></div>
+          <div class="stat"><b>9.4 万</b><span>读者共同参与</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="亚洲女性在城市街道上自然行走的日常穿搭" width="900" height="1000" loading="eager">
+        <figcaption class="hero-badge"><strong>本月主题：轻装通勤</strong>用更少的单品，搭出更自在的一周。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌主张</span>
+        <h2 id="about-title">亚洲妹xxxx 想做的事，其实很朴素</h2>
+        <p>不制造焦虑，也不贩卖完美。我们希望每个亚洲妹xxxx都能在信息过载的日常里，找到适合自己的节奏与审美坐标。</p>
+      </div>
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="亚洲女性在服装店内挑选简约服饰的生活场景" width="900" height="720" loading="lazy">
+        <div>
+          <h2>从一件合身的白衬衫开始</h2>
+          <p>很多亚洲妹xxxx的穿衣困惑，并非衣柜太空，而是缺少判断标准。我们走访了东京、首尔、上海、台北与曼谷的独立买手店，整理出一套更贴合亚洲身形的版型观察：肩线要落在自然肩点上下 1 厘米，袖长以露出手腕骨为宜，下摆长度与胯线保持半拳距离。</p>
+          <ul>
+            <li>以肤色明度而非流行色卡作为选色起点；</li>
+            <li>通勤单品优先考虑可机洗与抗皱性；</li>
+            <li>每季新增不超过五件，先做减法再做加法。</li>
+          </ul>
+          <p>我们也长期跟踪城市通勤数据。在湿度较高的南方城市，亚洲妹xxxx更偏好棉麻混纺与轻量针织；在昼夜温差大的北方城市，叠穿层次成为实用解法。这些细微差别，构成了我们内容里反复出现的真实依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">生活专题</span>
+        <h2 id="topics-title">亚洲妹xxxx 的四个日常切面</h2>
+        <p>穿搭、通勤、独处、社交，四个切面互相咬合，组成了亚洲都市女性一周的生活纹理。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="亚洲女性简约通勤穿搭的街拍风格照片" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">穿搭灵感</span>
+            <h3>三件单品撑起一周通勤</h3>
+            <p>用一件挺括外套、一条直筒长裤和一双低跟乐福鞋，组合出五种不重复的亚洲妹xxxx通勤造型，并给出洗涤与保养建议。</p>
+            <span class="meta">专题 · 约 6 分钟阅读</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="亚洲女性在地铁通勤途中阅读与听音乐的清晨" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag mint">通勤节奏</span>
+            <h3>早高峰里的四十分钟自我修复</h3>
+            <p>从播客清单到轻量拉伸，我们整理了亚洲妹xxxx在地铁与公交上可行的碎片化休息法，让通勤不再是纯粹的消耗。</p>
+            <span class="meta">专题 · 约 5 分钟阅读</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="亚洲女性在窗边书桌前安静阅读独处的午后" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag violet">独处时光</span>
+            <h3>一个人的周末，也可以很饱满</h3>
+            <p>亚洲妹xxxx如何安排独处的周六：逛菜市场、做一顿慢午餐、写三行日记。低成本的仪式感清单，随时可以开始。</p>
+            <span class="meta">专题 · 约 7 分钟阅读</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=70" alt="亚洲女性朋友在咖啡馆轻松交谈的社交时刻" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">社交边界</span>
+            <h3>舒服的关系，从会拒绝开始</h3>
+            <p>面对无效聚会与过度分享，亚洲妹xxxx可以怎样温和而清晰地划出边界？三位受访者分享了她们的真实话术。</p>
+            <span class="meta">专题 · 约 6 分钟阅读</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=800&q=70" alt="亚洲女性在清晨公园进行轻量运动舒展身体" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag mint">身心养护</span>
+            <h3>不追求强度的运动，更适合长期坚持</h3>
+            <p>每周三次、每次二十分钟的快走与拉伸，是很多亚洲妹xxxx更容易坚持的方案。我们记录了八周后的身体变化。</p>
+            <span class="meta">专题 · 约 5 分钟阅读</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=70" alt="亚洲女性在梳妆台前完成自然淡妆的日常护理" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">日常护理</span>
+            <h3>精简护肤的三步逻辑</h3>
+            <p>清洁、保湿、防晒，三个步骤做扎实，比堆叠十件产品更有效。针对亚洲妹xxxx常见的混合性肤质给出季节调整建议。</p>
+            <span class="meta">专题 · 约 4 分钟阅读</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">城市手记</span>
+        <h2 id="journal-title">亚洲妹xxxx 的真实记录</h2>
+        <p>按主题筛选，或用关键词搜索你关心的生活片段。每条手记都来自读者的真实投稿与编辑回访。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-filter="穿搭" aria-pressed="false" type="button">穿搭</button>
+        <button class="chip" data-filter="通勤" aria-pressed="false" type="button">通勤</button>
+        <button class="chip" data-filter="独处" aria-pressed="false" type="button">独处</button>
+        <button class="chip" data-filter="社交" aria-pressed="false" type="button">社交</button>
+      </div>
+      <div class="search-box" style="margin-bottom:16px;max-width:420px;">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索手记</label>
+        <input id="searchInput" type="search" placeholder="搜索关键词，如 通勤、衬衫、独处" autocomplete="off">
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示 6 条手记。</p>
+
+      <div class="journal" id="journalList">
+        <article class="entry" data-topic="穿搭">
+          <h3>把白衬衫穿出五种气质</h3>
+          <p>同一件白衬衫，扎进直筒裤是利落通勤，外搭针织披肩是周末松弛。亚洲妹xxxx的关键不在单品数量，而在比例与留白。</p>
+          <div class="row"><span>穿搭</span><span>2 次收藏</span>
+            <button class="like-btn" type="button" data-count="42" aria-pressed="false">♡ 42</button>
+          </div>
+        </article>
+        <article class="entry" data-topic="通勤">
+          <h3>地铁上的十分钟拉伸</h3>
+          <p>扶着立柱做肩颈放松，到站前完成一次深呼吸。很多亚洲妹xxxx反馈，这套动作让下午的疲惫感明显推迟。</p>
+          <div class="row"><span>通勤</span><span>1 次收藏</span>
+            <button class="like-btn" type="button" data-count="31" aria-pressed="false">♡ 31</button>
+          </div>
+        </article>
+        <article class="entry" data-topic="独处">
+          <h3>周六上午的菜市场漫游</h3>
+          <p>挑两把当季蔬菜，和摊主聊几句天气。亚洲妹xxxx的独处，不必远行，也能在熟悉的街区里获得新鲜感。</p>
+          <div class="row"><span>独处</span><span>3 次收藏</span>
+            <button class="like-btn" type="button" data-count="57" aria-pressed="false">♡ 57</button>
+          </div>
+        </article>
+        <article class="entry" data-topic="社交">
+          <h3>拒绝一场不合适的聚会</h3>
+          <p>“这次我先不参加了，下次有合适的活动再叫我。”简单一句，既保留善意，也守住了自己的时间。亚洲妹xxxx可以练习这样的表达。</p>
+          <div class="row"><span>社交</span><span>5 次收藏</span>
+            <button class="like-btn" type="button" data-count="64" aria-pressed="false">♡ 64</button>
+          </div>
+        </article>
+        <article class="entry" data-topic="穿搭">
+          <h3>小个子也能穿长外套</h3>
+          <p>关键在腰线与鞋型。亚洲妹xxxx选中长款外套时，内搭保持同色系，视觉重心自然上移，避免被衣长压住。</p>
+          <div class="row"><span>穿搭</span><span>4 次收藏</span>
+            <button class="like-btn" type="button" data-count="48" aria-pressed="false">♡ 48</button>
+          </div>
+        </article>
+        <article class="entry" data-topic="独处">
+          <h3>睡前写三行今天的小事</h3>
+          <p>不必长篇复盘，只写三行：今天吃到什么、遇见谁、哪一刻放松。很多亚洲妹xxxx用它替代了刷屏入睡的习惯。</p>
+          <div class="row"><span>独处</span><span>2 次收藏</span>
+            <button class="like-btn" type="button" data-count="39" aria-pressed="false">♡ 39</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="gallery-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">街拍图集</span>
+        <h2 id="gallery-title">街头与室内的亚洲妹xxxx瞬间</h2>
+        <p>来自读者投稿的日常影像。构图不求完美，但保留真实的光线与情绪。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="亚洲女性在自然光下的侧脸与短发造型" width="600" height="800" loading="lazy">
+          <figcaption>自然光下的短发</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=600&q=70" alt="亚洲女性在街边咖啡馆低头看手机的休闲时刻" width="600" height="800" loading="lazy">
+          <figcaption>街角咖啡的十分钟</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=70" alt="亚洲女性穿浅色外套在公园步道散步的全身照" width="600" height="800" loading="lazy">
+          <figcaption>轻装散步的午后</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1514315384763-ba401779410f?auto=format&fit=crop&w=600&q=70" alt="亚洲女性在书店翻阅杂志的安静阅读场景" width="600" height="800" loading="lazy">
+          <figcaption>书店里的慢时间</figcaption>
+        </figure>
+      </div>
+      <div class="talk">
+        <button class="btn btn-ghost" id="collectBtn" type="button" aria-pressed="false">♡ 收藏本期图集</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="submitBtn" type="button">我要投稿</button>
+        <button class="btn btn-primary" id="commentBtn" type="button">展开编辑点评</button>
+      </div>
+      <p id="commentText" hidden style="background:#f7f5fb;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--ink-soft);font-size:.94rem;margin-top:16px;">
+        编辑点评：这组影像里最打动人的是“不表演”的状态。亚洲妹xxxx的美感往往在放松时出现，肩颈不再紧绷、眼神有落点，衣服才真正成为人的陪衬。我们建议投稿时优先选择自然光、少滤镜、有生活痕迹的画面。
+      </p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于亚洲妹xxxx 的内容说明</h2>
+        <p>读者常问的几个问题，我们在这里集中回应。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>内容里的生活建议是专业意见吗？</summary>
+          <p>不是。页面中的穿搭、通勤与护理内容属于生活经验分享，不构成医疗、心理或消费决策建议。涉及身体不适与皮肤问题，请咨询专业人士。</p>
+        </details>
+        <details>
+          <summary>投稿的照片有什么要求？</summary>
+          <p>优先接受自然光、无过度修图的日常影像，分辨率不低于 1200 像素，并确保已获得出镜者同意。我们会在发布前与投稿人确认署名方式。</p>
+        </details>
+        <details>
+          <summary>为什么强调“亚洲妹xxxx”这个说法？</summary>
+          <p>它提醒我们关注亚洲女性的真实身形、肤色与生活场景，而不是照搬单一的审美模板。称呼只是入口，具体的人才是内容的核心。</p>
+        </details>
+        <details>
+          <summary>多久更新一次？</summary>
+          <p>常规节奏为每周三次，分别在周二、周四与周六。专题长文每月一期，街拍图集每两周更新一次。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-logo">亚洲妹xxxx</span>
+        <p>记录亚洲都市女性的日常选择与成长。我们相信，舒服的生活不需要标准答案，只需要更清醒的判断与更温和的坚持。</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#topics">生活专题</a></li>
+          <li><a href="#journal">城市手记</a></li>
+          <li><a href="#gallery">街拍图集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#gallery">影像投稿</a></li>
+          <li><a href="#journal">手记投稿</a></li>
+          <li><a href="#faq">投稿须知</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#about">编辑团队</a></li>
+          <li><a href="#faq">内容说明</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 亚洲妹xxxx · 保留所有权利</span>
+      <span>内容为生活经验分享，请理性参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">欢迎把你在城市里的生活片段发给我们。请准备 3 至 6 张原图、一段 200 字以内的说明，以及希望使用的署名。编辑会在五个工作日内回复。</p>
+    <a class="btn btn-primary" href="#journal" id="modalAction">先看看别人的手记</a>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"亚洲妹xxxx",
+  "url":"https://www.example.com/",
+  "description":"亚洲妹xxxx是面向亚洲都市年轻女性的生活方式平台，提供穿搭灵感、城市漫游、身心养护与真实故事。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"亚洲妹xxxx",
+    "description":"记录亚洲都市女性的日常选择与成长"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:location.href}).catch(function(){});
+    }else{
+      copyLink('分享链接已复制到剪贴板');
+    }
+  });
+
+  function copyLink(msg){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast(msg); }, function(){ fallbackCopy(url, msg); });
+    }else{
+      fallbackCopy(url, msg);
+    }
+  }
+  function fallbackCopy(text, msg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(msg); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){ copyLink('本页链接已复制，可分享给朋友'); });
+
+  /* collect */
+  var collectBtn = document.getElementById('collectBtn');
+  collectBtn.addEventListener('click', function(){
+    var on = collectBtn.getAttribute('aria-pressed') === 'true';
+    collectBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    collectBtn.textContent = on ? '♡ 收藏本期图集' : '♥ 已收藏本期图集';
+    showToast(on ? '已取消收藏' : '已收藏本期图集');
+  });
+
+  /* comment expand */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentText = document.getElementById('commentText');
+  commentBtn.addEventListener('click', function(){
+    var hidden = commentText.hasAttribute('hidden');
+    if(hidden){ commentText.removeAttribute('hidden'); commentBtn.textContent = '收起编辑点评'; }
+    else{ commentText.setAttribute('hidden',''); commentBtn.textContent = '展开编辑点评'; }
+  });
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalAction = document.getElementById('modalAction');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    modalTitle.textContent = '投稿入口';
+    modalBody.textContent = '欢迎把你在城市里的生活片段发给我们。请准备 3 至 6 张原图、一段 200 字以内的说明，以及希望使用的署名。编辑会在五个工作日内回复。';
+    modalAction.textContent = '先看看别人的手记';
+    modalAction.href = '#journal';
+    openModal();
+  });
+  function openModal(){ modal.classList.add('open'); document.getElementById('modalClose').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* filtering + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#journalList .entry'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var activeTopic = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    entries.forEach(function(el){
+      var topic = el.getAttribute('data-topic');
+      var text = el.textContent.toLowerCase();
+      var okTopic = (activeTopic === 'all' || topic === activeTopic);
+      var okText = (!q || text.indexOf(q) !== -1);
+      var show = okTopic && okText;
+      el.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    var old = document.getElementById('emptyState');
+    if(old) old.parentNode.removeChild(old);
+    if(count === 0){
+      var p = document.createElement('p');
+      p.className = 'empty';
+      p.id = 'emptyState';
+      p.textContent = '没有匹配的手记，换个关键词或主题试试。';
+      document.getElementById('journalList').appendChild(p);
+    }
+    hint.textContent = '当前显示 ' + count + ' 条手记。';
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTopic = btn.getAttribute('data-filter');
+      chips.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* likes */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = on ? base : base + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = (on ? '♡ ' : '♥ ') + next;
+      showToast(on ? '已取消点赞' : '感谢点赞，已记录你的喜欢');
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+        </html>
